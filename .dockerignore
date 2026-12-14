@@ -1,0 +1,5 @@
+node_modules
+dist
+.git
+minikube-linux-amd64
+*.log
